@@ -1,0 +1,3 @@
+allowBuilds:
+  mcp-sqlite: true
+  sqlite3: true

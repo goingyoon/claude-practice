@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/going/Desktop/gayoung/web3/claude_practice/mcp/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+        "/Users/going/Desktop/gayoung/web3/claude_practice"
+      ],
+      "env": {}
+    },
+    "sqlite": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/going/Desktop/gayoung/web3/claude_practice/mcp/node_modules/mcp-sqlite/mcp-sqlite-server.js",
+        "/Users/going/Desktop/gayoung/web3/claude_practice/data/practice.db"
+      ],
+      "env": {}
+    }
+  }
+}

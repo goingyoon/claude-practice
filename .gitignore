@@ -1,0 +1,14 @@
+# 빌드 결과물
+rust/target/
+ts/dist/
+
+# 패키지
+node_modules/
+ts/node_modules/
+mcp/node_modules/
+
+# 로컬 DB (개인 데이터)
+data/
+
+# Claude Code 개인 설정 (팀 공유 X)
+.claude/settings.local.json
